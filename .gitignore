@@ -1,0 +1,8 @@
+node_modules
+dist
+test-results
+playwright-report
+# Datos personales: nunca se publican
+datos-personales
+prompt-app-gym.md
+rumbo-a-agosto-copia-*.json
